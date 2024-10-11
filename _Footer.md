@@ -53,4 +53,4 @@
 
 ### 会议图片
 
-![](C:\Users\user\Desktop\BEE19B41E0E78D9EC7DEF3A441C09989.jpg)
+![](https://github.com/separate007/software_engineer/blob/main/Docs/%E7%AB%8B%E9%A1%B9%E4%BC%9A%E8%AE%AE/comment_record.jpg)
